@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4A1C28"/><stop offset=".48" stop-color="#6B2D3E"/><stop offset="1" stop-color="#F5F0E8"/></linearGradient>
+<radialGradient id="r" cx="74%" cy="30%" r="48%"><stop offset="0" stop-color="#E2C99A" stop-opacity=".55"/><stop offset=".55" stop-color="#C9A96E" stop-opacity=".12"/><stop offset="1" stop-color="#C9A96E" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1280" height="720" fill="url(#g)"/>
+<rect width="1280" height="720" fill="url(#r)"/>
+<text x="90" y="170" fill="#E2C99A" font-family="Arial, sans-serif" font-size="21" letter-spacing="8">LUXURY PILATES BOUTIQUE</text>
+<text x="88" y="360" fill="#FAF8F4" font-family="Georgia, serif" font-size="124">Pilaze</text>
+<text x="88" y="480" fill="#FAF8F4" font-family="Georgia, serif" font-size="124" font-style="italic">Society</text>
+<text x="94" y="548" fill="#F5F0E8" opacity=".82" font-family="Arial, sans-serif" font-size="28">Where movement becomes ritual</text>
+</svg>
